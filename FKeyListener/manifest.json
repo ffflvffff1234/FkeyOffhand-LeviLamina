@@ -1,0 +1,21 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "FKeyListener",
+        "description": "监听F键的底层钩子插件",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 21, 13]
+    },
+    "modules": [
+        {
+            "type": "native",
+            "name": "FKeyListener"
+        }
+    ],
+    "dependencies": [
+        {
+            "module_name": "levilamina",
+            "version": [1, 9, 5]
+        }
+    ]
+}

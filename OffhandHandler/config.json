@@ -1,0 +1,24 @@
+{
+    "enabled": true,
+    "fallbackToSneak": true,
+    "silentCommands": true,
+    "whitelist": {
+        "items": [
+            "minecraft:torch",
+            "minecraft:shears",
+            "minecraft:water_bucket",
+            "minecraft:lava_bucket",
+            "minecraft:flint_and_steel",
+            "minecraft:ender_pearl",
+            "minecraft:snowball",
+            "minecraft:egg",
+            "minecraft:arrow",
+            "minecraft:firework_rocket"
+        ],
+        "enableAll": false
+    },
+    "offhandUse": {
+        "enabled": true,
+        "priority": "mainhand_first"
+    }
+}

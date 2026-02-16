@@ -1,0 +1,26 @@
+{
+    packages = {
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\7\7z\19.00\5d9443e8176e475d9915057113db5607]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\n\ninja\v1.13.1\fd5a0995dca64146a4f4c4dbff879aad]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\e\entt\v3.15.0\18a7c66ceb6a4245aa7ca5b637cbf536]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\e\expected-lite\v0.8.0\36ca3aab48a04473a0b2d34e01875b34]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\f\fmt\11.2.0\ee1902dd7cff4195a287949f80dbce70]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\g\gsl\v4.0.0\cc4533ab1d88423b98d8fbee7dce0557]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\g\glm\1.0.1\18615f0387cd4e2ab2e9ea9965afc784]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\s\snappy\1.2.2\b3244272357b4994abb43dc0aa939d28]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\l\leveldb\1.23\2532d000dc9d47cbb618c80ba0e6d806]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\m\magic_enum\v0.9.7\03e2990032db4ea08102d17ff8a57da7]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\n\nlohmann_json\v3.11.3\826582eb66794908a16a49dbdd33bec4]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\r\rapidjson\v1.1.0\541d06a92bbb4f8fac523353c2426c15]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\d\debug_assert\v1.3.4\e3515434506a445792c1c83600bcf899]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\t\type_safe\v0.2.4\4b33a9a5c8154bd58b7d4007150f50b7]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\p\pcg_cpp\v1.0.0\6c550fbfc1bb49fbbed872829f6090b0]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\p\pfr\2.1.1\45e5102591a649fda279e67eaf92482a]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\s\symbolprovider\v1.2.0\716edebcb0f14dbbbc97a0d6aa352593]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\c\concurrentqueue\v1.0.4\0cd923cdfb6a4256954a994422b17de9]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\p\prelink\v0.7.1\cbfec237777e4c5bbf3ce45b82fe7e48]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\b\bedrockdata\v1.21.132-server.7\0e42de173e4f476285797b97239f6781]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\l\levilamina\1.9.5\c57883566cf3486cb5d8749f2ccf13d1]],
+        [[C:\Users\lvyg\AppData\Local\.xmake\packages\p\parallel-hashmap\v1.3.12\47b4dd3f84f34e9d98b4cde1eedee54d]]
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "OffhandHandler",
+        "description": "副手物品处理插件，支持F键交换和背包拖拽",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 21, 13]
+    },
+    "modules": [
+        {
+            "type": "javascript",
+            "name": "OffhandHandler",
+            "entry": "OffhandHandler.js"
+        }
+    ],
+    "dependencies": [
+        {
+            "module_name": "levilamina",
+            "version": [1, 9, 5]
+        },
+        {
+            "module_name": "FKeyListener",
+            "version": [1, 0, 0]
+        }
+    ]
+}
